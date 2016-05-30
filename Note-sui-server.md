@@ -1,0 +1,1 @@
+* [[GUIDE] Bugeting a server (aka. Surviving the EULA)](https://www.spigotmc.org/threads/guide-bugeting-a-server-aka-surviving-the-eula.31789/)
