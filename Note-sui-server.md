@@ -5,3 +5,7 @@
 
 ### Server alternativi
 * [PaperMC](https://github.com/PaperMC/Paper)
+
+### EULA
+* [EULA](https://account.mojang.com/documents/minecraft_eula)
+* [SERVER MONETISATION](https://mojang.com/2014/06/lets-talk-server-monetisation/)
