@@ -9,3 +9,4 @@
 ### EULA
 * [EULA](https://account.mojang.com/documents/minecraft_eula)
 * [SERVER MONETISATION](https://mojang.com/2014/06/lets-talk-server-monetisation/)
+* [PROMOTIONS](https://mojang.com/2016/05/lets-talk-promotions-in-minecraft/)
